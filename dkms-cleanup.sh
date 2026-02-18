@@ -188,7 +188,7 @@ perform_removal() {
 ###############################################################################
 print_summary() {
     log ""
-    log "Cleanup complete. Removed $REMOVED item(s)."
+    log "Cleanup complete. Removed $REMOVED item(s)"
 
     if [[ "$REMOVED" -gt 0 ]]; then
         log ""
